@@ -158,6 +158,13 @@ class RacunType
     private $specNamj = null;
 
     /**
+     * Osobni identifikacijski broj primatelja racuna.
+     *
+     * @var string $oibPrimateljaRacuna
+     */
+    private $oibPrimateljaRacuna = null;
+
+    /**
      * Gets as oib
      *
      * Osobni identifikacijski broj obveznika fiskalizacije.
@@ -842,6 +849,32 @@ class RacunType
     public function setSpecNamj($specNamj)
     {
         $this->specNamj = $specNamj;
+        return $this;
+    }
+
+    /**
+     * Gets as oibPrimateljaRacuna
+     *
+     * Osobni identifikacijski broj primatelja racuna.
+     *
+     * @return string
+     */
+    public function getOibPrimateljaRacuna()
+    {
+        return $this->oibPrimateljaRacuna;
+    }
+
+    /**
+     * Sets a new oibPrimateljaRacuna
+     *
+     * Osobni identifikacijski broj primatelja racuna.
+     *
+     * @param string $oibPrimateljaRacuna
+     * @return self
+     */
+    public function setOibPrimateljaRacuna($oibPrimateljaRacuna)
+    {
+        $this->oibPrimateljaRacuna = $oibPrimateljaRacuna;
         return $this;
     }
 

@@ -9,3 +9,6 @@ build/logs
 .idea
 .env
 FISKAL_NEW.p12
+
+
+.DS_Store

@@ -553,6 +553,13 @@
           </restriction>
         </simpleType>
       </element>
+      <element name="OibPrimateljaRacuna" type="tns:OibType" minOccurs="0" maxOccurs="1">
+        <annotation>
+          <documentation>
+            Osobni identifikacijski broj primatelja racuna.
+          </documentation>
+        </annotation>
+      </element>
     </sequence>
   </complexType>
 

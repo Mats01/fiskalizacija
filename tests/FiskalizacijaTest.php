@@ -115,6 +115,7 @@ class FiskalizacijaTest extends TestCase
 
         $bill->setZastKod($zastKod);
         $bill->setNakDost(false);
+        $bill->setOibPrimateljaRacuna('12345678901');
 
         $billRequest = new RacunZahtjev();
         $billRequest->setRacun($bill);
