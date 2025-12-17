@@ -1,12 +1,11 @@
 {
-    "name": "nticaric/fiskalizacija",
+    "name": "Mats01/fiskalizacija",
     "description": "PHP API za fiskalizaciju računa",
-    "homepage": "http://github.com/nticaric/fiskalizacija",
+    "homepage": "http://github.com/Mats01/fiskalizacija",
     "license": "MIT",
     "type": "library",
     "authors": [{
-        "name": "Nenad Ticaric",
-        "email": "nticaric@gmail.com"
+        "name": "Mats01"
     }],
     "require": {
         "php": ">=7.3.0",
@@ -24,7 +23,7 @@
     },
     "autoload": {
         "psr-4": {
-            "Nticaric\\Fiskalizacija\\": "src/"
+            "Mats01\\Fiskalizacija\\": "src/"
         }
     }
 }
