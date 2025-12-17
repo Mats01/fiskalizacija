@@ -2,8 +2,7 @@
 
 use DateTime;
 use Endroid\QrCode\Builder\Builder;
-use Endroid\QrCode\ErrorCorrectionLevel;
-use Endroid\QrCode\QrCode;
+use Endroid\QrCode\ErrorCorrectionLevel\ErrorCorrectionLevelMedium;
 
 class QRGenerator
 {
@@ -37,9 +36,9 @@ class QRGenerator
         $result = Builder::create()
             ->data($url)
             ->size(135)
-            ->errorCorrectionLevel(ErrorCorrectionLevel::Medium)
+            ->errorCorrectionLevel(new ErrorCorrectionLevelMedium())
             ->build();
 
         return $result->getDataUri();
-    }
+    }   
 }
